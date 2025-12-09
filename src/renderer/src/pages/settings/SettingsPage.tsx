@@ -10,7 +10,6 @@ import {
   FileCode,
   Hammer,
   HardDrive,
-  Info,
   MonitorCog,
   NotebookPen,
   Package,
@@ -148,12 +147,12 @@ const SettingsPage: FC = () => {
             </MenuItem>
           </MenuItemLink>
           <Divider />
-          <MenuItemLink to="/settings/about">
+          {/* <MenuItemLink to="/settings/about">
             <MenuItem className={isRoute('/settings/about')}>
               <Info size={18} />
               {t('settings.about.label')}
             </MenuItem>
-          </MenuItemLink>
+          </MenuItemLink> */}
         </SettingMenus>
         <SettingContent>
           <Routes>

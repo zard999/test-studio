@@ -1,3 +1,13 @@
+/*
+ * @Author: zyh
+ * @Date: 2025-12-09 13:11:05
+ * @LastEditors: zyh
+ * @LastEditTime: 2025-12-09 14:20:12
+ * @FilePath: \cherry-studio\src\renderer\src\config\sidebar.ts
+ * @Description: 
+ * 
+ * Copyright (c) 2025 by 穿越, All Rights Reserved. 
+ */
 import type { SidebarIcon } from '@renderer/types'
 
 /**
@@ -7,9 +17,9 @@ import type { SidebarIcon } from '@renderer/types'
 export const DEFAULT_SIDEBAR_ICONS: SidebarIcon[] = [
   'assistants',
   'store',
-  'paintings',
+  // 'paintings',
   'translate',
-  'minapp',
+  // 'minapp',
   'knowledge',
   'files',
   'code_tools',

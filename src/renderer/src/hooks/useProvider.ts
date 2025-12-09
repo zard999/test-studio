@@ -1,3 +1,13 @@
+/*
+ * @Author: zyh
+ * @Date: 2025-12-09 13:11:05
+ * @LastEditors: zyh
+ * @LastEditTime: 2025-12-09 16:20:33
+ * @FilePath: \cherry-studio\src\renderer\src\hooks\useProvider.ts
+ * @Description: 
+ * 
+ * Copyright (c) 2025 by 穿越, All Rights Reserved. 
+ */
 import { createSelector } from '@reduxjs/toolkit'
 import { CHERRYAI_PROVIDER } from '@renderer/config/providers'
 import { getDefaultProvider } from '@renderer/services/AssistantService'
@@ -18,7 +28,7 @@ import { useDefaultModel } from './useAssistant'
 
 const selectEnabledProviders = createSelector(
   (state) => state.llm.providers,
-  (providers) => providers.filter((p) => p.enabled).concat(CHERRYAI_PROVIDER)
+  (providers) => providers.filter((p) => p.enabled)
 )
 
 export function useProviders() {

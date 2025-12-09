@@ -18,12 +18,10 @@ import {
   FileSearch,
   Folder,
   Languages,
-  LayoutGrid,
   MessageSquare,
   Monitor,
   Moon,
   NotepadText,
-  Palette,
   Settings,
   Sparkle,
   Sun
@@ -133,9 +131,9 @@ const MainMenus: FC = () => {
   const iconMap = {
     assistants: <MessageSquare size={18} className="icon" />,
     store: <Sparkle size={18} className="icon" />,
-    paintings: <Palette size={18} className="icon" />,
+    // paintings: <Palette size={18} className="icon" />,
     translate: <Languages size={18} className="icon" />,
-    minapp: <LayoutGrid size={18} className="icon" />,
+    // minapp: <LayoutGrid size={18} className="icon" />,
     knowledge: <FileSearch size={18} className="icon" />,
     files: <Folder size={18} className="icon" />,
     notes: <NotepadText size={18} className="icon" />,
@@ -153,8 +151,8 @@ const MainMenus: FC = () => {
     code_tools: '/code',
     notes: '/notes'
   }
-
-  return sidebarIcons.visible.map((icon) => {
+  console.log('sidebarIcons.visible',  sidebarIcons.visible)
+  return ['assistants', 'store', 'translate', 'knowledge', 'files', 'code_tools', 'notes'].map((icon) => {
     const path = pathMap[icon]
     const isActive = path === '/' ? isRoute(path) : isRoutes(path)
 

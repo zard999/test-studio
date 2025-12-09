@@ -1,4 +1,4 @@
-import type { Model, SystemProviderId } from '@renderer/types'
+import type { Model } from '@renderer/types'
 
 export const glm45FlashModel: Model = {
   id: 'glm-4.5-flash',
@@ -14,16 +14,25 @@ export const qwen38bModel: Model = {
   group: 'Qwen'
 }
 
-export const SYSTEM_MODELS: Record<SystemProviderId | 'defaultModel', Model[]> = {
+export const qwen3235BA22BW8A8: Model = {
+  id: 'Qwen3-235B-A22B-W8A8',
+  provider: 'qwen3',
+  name: 'Qwen3-235B-A22B-W8A8',
+  group: 'Qwen3'
+}
+
+export const SYSTEM_MODELS: Record<string, Model[]> = {
   defaultModel: [
     // Default assistant model
-    glm45FlashModel,
+    qwen3235BA22BW8A8,
+    // glm45FlashModel,
     // Default topic naming model
-    qwen38bModel,
+    // qwen38bModel,
+    qwen3235BA22BW8A8,
     // Default translation model
-    glm45FlashModel,
+    // glm45FlashModel,
     // Default quick assistant model
-    glm45FlashModel
+    // glm45FlashModel
   ],
   cherryin: [],
   vertexai: [],

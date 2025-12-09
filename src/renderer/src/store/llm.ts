@@ -48,7 +48,7 @@ export const initialState: LlmState = {
   defaultModel: SYSTEM_MODELS.defaultModel[0],
   topicNamingModel: SYSTEM_MODELS.defaultModel[1],
   quickModel: SYSTEM_MODELS.defaultModel[1],
-  translateModel: SYSTEM_MODELS.defaultModel[2],
+  translateModel: SYSTEM_MODELS.defaultModel[0],
   quickAssistantId: '',
   providers: SYSTEM_PROVIDERS,
   settings: {
