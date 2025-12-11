@@ -712,11 +712,45 @@ export const SYSTEM_PROVIDERS_CONFIG: Record<string, SystemProvider> = {
     isSystem: true,
     enabled: true
   },
+  baai: {
+    id: 'baai',
+    name: 'baai',
+    type: 'openai',
+    apiKey: 'sk-Q^h1rJCna17Y9xeH',
+    apiHost: 'http://192.168.98.11:8003/v1#',
+    models: [
+      {
+        id: 'BAAI/bge-m3',
+        provider: 'baai',
+        name: 'BAAI/bge-m3',
+        group: 'BAAI'
+      }
+    ],
+    isSystem: true,
+    enabled: true
+  },
+  baai2: {
+    id: 'baai2',
+    name: 'baai2',
+    type: 'openai',
+    apiKey: 'sk-Q^h1rJCna17Y9xeH',
+    apiHost: 'http://192.168.98.11:8004/v1#',
+    models: [
+      {
+        id: 'BAAI/bge-reranker-v2-m3',
+        provider: 'baai2',
+        name: 'BAAI/bge-reranker-v2-m3',
+        group: 'BAAI2'
+      }
+    ],
+    isSystem: true,
+    enabled: true
+  },
 } as const
 
 export const SYSTEM_PROVIDERS: SystemProvider[] = Object.values(SYSTEM_PROVIDERS_CONFIG)
 
-export const PROVIDER_LOGO_MAP: AtLeast<SystemProviderId, string> = {
+export const PROVIDER_LOGO_MAP: AtLeast<string, string> = {
   cherryin: CherryInProviderLogo,
   ph8: Ph8ProviderLogo,
   '302ai': Ai302ProviderLogo,
@@ -803,7 +837,7 @@ type ProviderUrls = {
   }
 }
 
-export const PROVIDER_URLS: Record<SystemProviderId, ProviderUrls> = {
+export const PROVIDER_URLS: Record<string, ProviderUrls> = {
   cherryin: {
     api: {
       url: 'https://open.cherryin.net'
@@ -1459,6 +1493,24 @@ export const PROVIDER_URLS: Record<SystemProviderId, ProviderUrls> = {
     websites: {
       official: 'https://qwen3.ai',
       docs: 'https://qwen3.ai/docs',
+    }
+  },
+  baai: {
+    api: {
+      url: 'http://192.168.98.11:8003',
+    },
+    websites: {
+      official: '',
+      docs: '',
+    }
+  },
+  baai2: {
+    api: {
+      url: 'http://192.168.98.11:8004',
+    },
+    websites: {
+      official: '',
+      docs: '',
     }
   }
 }

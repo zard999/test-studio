@@ -190,7 +190,9 @@ export const SystemProviderIdSchema = z.enum([
   'sophnet',
   'gateway',
   'cerebras',
-  'qwen3'
+  'qwen3',
+  'baai',
+  'baai2'
 ])
 
 export type SystemProviderId = z.infer<typeof SystemProviderIdSchema>
@@ -260,7 +262,9 @@ export const SystemProviderIds = {
   huggingface: 'huggingface',
   gateway: 'gateway',
   cerebras: 'cerebras',
-  qwen3: 'qwen3'
+  qwen3: 'qwen3',
+  baai: 'baai',
+  baai2: 'baai2'
 } as const satisfies Record<SystemProviderId, SystemProviderId>
 
 type SystemProviderIdTypeMap = typeof SystemProviderIds

@@ -385,7 +385,7 @@ const ProviderSetting: FC<Props> = ({ providerId }) => {
         <Flex align="center" gap={8}>
           <ProviderName>{fancyProviderName}</ProviderName>
           {officialWebsite && (
-            <Link target="_blank" href={providerConfig.websites.official} style={{ display: 'flex' }}>
+            <Link target="_blank" href={providerConfig.websites?.official} style={{ display: 'flex' }}>
               <Button type="text" size="small" icon={<SquareArrowOutUpRight size={14} />} />
             </Link>
           )}
